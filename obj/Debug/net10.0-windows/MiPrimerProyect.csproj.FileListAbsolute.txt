@@ -1,0 +1,14 @@
+C:\Users\Usuario\Desktop\MiPrimerProyect\bin\Debug\net10.0-windows\MiPrimerProyect.exe
+C:\Users\Usuario\Desktop\MiPrimerProyect\bin\Debug\net10.0-windows\MiPrimerProyect.deps.json
+C:\Users\Usuario\Desktop\MiPrimerProyect\bin\Debug\net10.0-windows\MiPrimerProyect.runtimeconfig.json
+C:\Users\Usuario\Desktop\MiPrimerProyect\bin\Debug\net10.0-windows\MiPrimerProyect.dll
+C:\Users\Usuario\Desktop\MiPrimerProyect\bin\Debug\net10.0-windows\MiPrimerProyect.pdb
+C:\Users\Usuario\Desktop\MiPrimerProyect\obj\Debug\net10.0-windows\MiPrimerProyect.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Desktop\MiPrimerProyect\obj\Debug\net10.0-windows\MiPrimerProyect.AssemblyInfoInputs.cache
+C:\Users\Usuario\Desktop\MiPrimerProyect\obj\Debug\net10.0-windows\MiPrimerProyect.AssemblyInfo.cs
+C:\Users\Usuario\Desktop\MiPrimerProyect\obj\Debug\net10.0-windows\MiPrimerProyect.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Desktop\MiPrimerProyect\obj\Debug\net10.0-windows\MiPrimerProyect.dll
+C:\Users\Usuario\Desktop\MiPrimerProyect\obj\Debug\net10.0-windows\refint\MiPrimerProyect.dll
+C:\Users\Usuario\Desktop\MiPrimerProyect\obj\Debug\net10.0-windows\MiPrimerProyect.pdb
+C:\Users\Usuario\Desktop\MiPrimerProyect\obj\Debug\net10.0-windows\MiPrimerProyect.genruntimeconfig.cache
+C:\Users\Usuario\Desktop\MiPrimerProyect\obj\Debug\net10.0-windows\ref\MiPrimerProyect.dll
